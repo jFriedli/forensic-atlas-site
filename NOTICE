@@ -1,0 +1,20 @@
+ForensicAtlas
+Copyright 2026 ForensicAtlas contributors
+
+Apache License 2.0 applies to project-owned software in this build
+(https://www.apache.org/licenses/LICENSE-2.0).
+
+Creative Commons Attribution 4.0 International applies to project-owned
+editorial research material: German summaries, taxonomy and approved claims.
+Credit ForensicAtlas, retain the link https://creativecommons.org/licenses/by/4.0/
+and indicate changes.
+
+Third-party material keeps its own terms and credits:
+- Court decisions and excerpts: the originating Swiss courts, as named in each
+  case record.
+- OpenCaseLaw / Swiss Case Law dataset packaging and metadata:
+  https://huggingface.co/datasets/voilaj/swiss-caselaw
+- Swiss Confederation / Fedlex: legislation and official versions.
+- SQLite (public domain) and @sqlite.org/sqlite-wasm (Apache-2.0).
+- Next.js, React and the other bundled libraries under their own licences;
+  see the source repository's package-lock.json.

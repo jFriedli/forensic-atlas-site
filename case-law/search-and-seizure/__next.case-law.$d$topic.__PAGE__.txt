@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"/labs/forensic-atlas/_next/static/chunks/12zzghlqdi8c5.js"
+3:"/labs/forensic-atlas/_next/static/chunks/0mq3wz2-feqf5.js"
+4:"/labs/forensic-atlas/_next/static/chunks/2j3g-q44j05jd.js"
+5:"/labs/forensic-atlas/_next/static/chunks/2ro2lr7z1zqvl.js"
+6:"/labs/forensic-atlas/_next/static/chunks/09_3tsx2cceq8.js"
+7:"/labs/forensic-atlas/_next/static/chunks/3ys-j1huoc1cj.js"
+8:"DownloadInterceptor"
+9:I[99607,["$2","$3","$4","$5","$6","$7"],"$8"]
+a:I[22016,["$2","$3","$4","$5","$6","$7"],""]
+b:I[14458,["$2","$3","$4","$5","$6","$7"],"Navigation"]
+c:I[39756,["$2","$3","$4","$5","$6","$7"],"default"]
+d:I[37457,["$2","$3","$4","$5","$6","$7"],"default"]
+19:"ViewportBoundary"
+1a:I[97367,["$2","$3","$4","$5","$6","$7"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2","$3","$4","$5","$6","$7"],"$1b"]
+1d:"$Sreact.suspense"
+:HL["/labs/forensic-atlas/_next/static/chunks/1jxb48tddp-ao.css","style"]
+f:X
+12:X
+12:C
+15:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"document","children":[["$","header",null,{"children":[["$","$La",null,{"href":"/case-law","className":"text-accent underline","children":"Rechtsprechung"}],["$","h1",null,{"className":"mt-3","children":"Durchsuchung und Beschlagnahme"}],["$","p",null,{"children":"Fragen zur Durchsuchung von Räumen, Aufzeichnungen, Personen und Gegenständen sowie zu deren Beschlagnahme."}]]}],false,["$","section",null,{"children":[["$","h2",null,{"children":"Gesetzesreferenzen"}],["$","p",null,{"children":"Die Referenzen erläutern die Taxonomie. Die im Einzelfall anwendbare Fassung ergibt sich aus dem jeweiligen Entscheid."}],["$","ul",null,{"className":"source-list","children":[["$","li","https://fedlex.data.admin.ch/eli/cc/2010/267/tit_5/chap_4",{"children":["$","$La",null,{"href":"https://www.fedlex.admin.ch/eli/cc/2010/267/20250401/de","children":"StPO, 5. Titel, 4. Kapitel"}]}],["$","li","https://fedlex.data.admin.ch/eli/cc/2010/267/tit_5/chap_7",{"children":["$","$La",null,{"href":"https://www.fedlex.admin.ch/eli/cc/2010/267/20250401/de","children":"StPO, 5. Titel, 7. Kapitel"}]}]]}]]}],"$L16"]}],null,"$L17"]}],"p":"$@18","v":null,"s":"$f"}}]]
+13:[["children",{"s":{"n":"topic","t":"d","k":"search-and-seizure","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
+10:[["children",{"s":"case-law","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/labs/forensic-atlas/_next/static/chunks/1jxb48tddp-ao.css","precedence":"next"}],["$","script","script-0",{"src":"/labs/forensic-atlas/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/labs/forensic-atlas/_next/static/chunks/0mq3wz2-feqf5.js","async":true}],["$","script","script-2",{"src":"/labs/forensic-atlas/_next/static/chunks/2j3g-q44j05jd.js","async":true}],["$","script","script-3",{"src":"/labs/forensic-atlas/_next/static/chunks/2ro2lr7z1zqvl.js","async":true}],["$","script","script-4",{"src":"/labs/forensic-atlas/_next/static/chunks/09_3tsx2cceq8.js","async":true}],["$","script","script-5",{"src":"/labs/forensic-atlas/_next/static/chunks/3ys-j1huoc1cj.js","async":true}]],["$","html",null,{"lang":"de-CH","children":["$","body",null,{"children":[["$","$L9",null,{}],["$","a",null,{"className":"skip-link","href":"#inhalt","children":"Zum Inhalt springen"}],["$","div",null,{"className":"shell","children":[["$","header",null,{"className":"sidebar","children":[["$","$La",null,{"className":"wordmark","href":"/","aria-label":"ForensicAtlas – Übersicht","children":[["$","span",null,{"className":"project-mark","aria-hidden":"true","children":[["$","i",null,{}],["$","i",null,{}],["$","i",null,{}],["$","i",null,{}]]}],["$","span",null,{"children":["Forensic",["$","span",null,{"className":"wordmark-accent","children":"Atlas"}]]}]]}],["$","$Lb",null,{}]]}],["$","div",null,{"className":"page","children":[["$","main",null,{"id":"inhalt","className":"content","tabIndex":-1,"children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"footer","children":[["$","span",null,{"children":"ForensicAtlas"}],["$","span",null,{"children":"Unabhängiges Forschungsprojekt"}],["$","$La",null,{"className":"text-accent underline","href":"/privacy","children":"Datenschutz"}]]}]]}]]}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Rechtsfrage | ForensicAtlas"}],["$","meta","1",{"name":"description","content":"Digitale Beweismittel und Forensik in der Schweizer Rechtsprechung"}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$f"}},"u":"$@1f","b":"XQ7vQasF7mdLsgwof4fBk"}
+20:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
+16:["$","section",null,{"children":[["$","h2",null,{"children":"Entscheidungen zum Thema"}],false,["$","p",null,{"children":"Im aktuellen Datensatz gibt es keine freigegebenen Entscheide zu diesem Thema."}],false]}]
+17:["$","$L20",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+f:300
+21:null
+1f:true
+f:C
+14:"$undefined"
+11:"$undefined"
+e:"$undefined"
+1e:"$undefined"
+18:"$undefined"
