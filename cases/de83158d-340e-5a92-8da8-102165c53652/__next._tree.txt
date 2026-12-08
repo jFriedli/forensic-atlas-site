@@ -1,0 +1,5 @@
+:HL["/labs/forensic-atlas/_next/static/chunks/1jxb48tddp-ao.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"de83158d-340e-5a92-8da8-102165c53652","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"cases","h":262240,"c":"$Q2"}]]
+0:{"b":"GUkhmILVWuOUhsDEdZ3ZA","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
