@@ -1,4 +1,4 @@
 :HL["/labs/forensic-atlas/_next/static/chunks/1jxb48tddp-ao.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"legislation","h":96,"c":"$Q2"}]]
-0:{"b":"XQ7vQasF7mdLsgwof4fBk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"yyPcgy5MtYzy899PqZmdK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
